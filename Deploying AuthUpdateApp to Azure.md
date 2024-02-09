@@ -1,5 +1,3 @@
-# Deploying `AuthUpdateApp` to Azure
-
 This is a visualization of all of the resources that will be created for `AuthUpdateApp` in Azure:
 
 ![Visualization of the resources created for AuthUpdateApp in Azure](./_images/AuthUpdateApp_Azure_visualization.jpg)
