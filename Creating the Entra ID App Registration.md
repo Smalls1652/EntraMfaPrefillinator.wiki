@@ -1,5 +1,3 @@
-# Creating the Entra ID App Registration
-
 In order for `AuthUpdateApp` to retrieve users and update their authentication methods, an app registration needs to be set up in your Entra ID tenant.
 
 ## Entra ID admin portal
